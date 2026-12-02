@@ -1,0 +1,294 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kanal Aggarwal Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: a resume rebuilt as a poster. Ultramarine hero, credentials overlapping its edge, then education, a vertical experience timeline, skills, numbers, contact. */
+:root{
+  --bg:#FFFFFF; --surface:#F3F4FC; --ink:#10132B; --muted:#5B6180; --line:#DADDF0;
+  --blue:#2231D6; --blue-deep:#161FA0; --sun:#FFC93C; --sun-ink:#3A2A00;
+  --accent:#2231D6; --chipbg:#ECEEFF;
+  --hero:#2231D6; --hero-ink:#FFFFFF; --hero-soft:rgba(255,255,255,.78);
+  --display:'Bricolage Grotesque','Inter',system-ui,sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A0D1C; --surface:#131839; --ink:#EEF0FF; --muted:#9EA5CC; --line:#26305E;
+  --accent:#8F9BFF; --chipbg:#1A2150; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A0D1C; --surface:#131839; --ink:#EEF0FF; --muted:#9EA5CC; --line:#26305E;
+  --accent:#8F9BFF; --chipbg:#1A2150; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+.in{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.05;letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.label{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--hero-ink);
+  margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 56px);padding-bottom:128px}
+.hero::before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-160px;top:-220px;
+  background:radial-gradient(circle at 35% 35%,#4B58F2,transparent 68%);pointer-events:none}
+.hero::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;right:-110px;bottom:-150px;
+  border:40px solid rgba(255,201,60,.9);pointer-events:none}
+.hero .in{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:28px 48px;justify-content:space-between}
+.hero-text{flex:1 1 520px;min-width:0}
+.hero .label{color:var(--sun);margin-bottom:20px}
+h1{font-size:clamp(48px,10vw,108px);font-weight:800;margin-bottom:22px}
+.lead{font-size:clamp(18px,2.4vw,23px);line-height:1.5;max-width:40ch;color:var(--hero-soft)}
+.mono{flex:0 0 auto;width:clamp(120px,20vw,200px);aspect-ratio:1;border-radius:50%;background:var(--sun);color:var(--blue-deep);
+  display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:clamp(46px,8vw,80px);letter-spacing:-.04em;
+  box-shadow:0 0 0 12px rgba(255,255,255,.12)}
+.reach{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:15.5px;font-weight:500}
+.reach span{color:var(--hero-ink);overflow-wrap:anywhere;border-bottom:1px solid rgba(255,255,255,.4)}
+
+/* credentials, overlapping the hero edge */
+.creds{position:relative;z-index:2;margin-top:-72px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cred{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:0 18px 40px -22px rgba(16,19,43,.45)}
+.cred b{display:block;font-family:var(--display);font-size:clamp(26px,3.4vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:6px}
+.cred span{display:block;color:var(--muted);font-size:14.5px}
+.cred.hot{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}
+.cred.hot span{color:var(--sun-ink);opacity:.8}
+
+/* sections */
+section{padding:64px 0 0}
+.head{display:flex;align-items:baseline;gap:16px;margin-bottom:26px}
+h2{font-size:clamp(30px,4.6vw,46px);font-weight:800}
+.head::after{content:"";flex:1;height:2px;background:var(--line);min-width:20px}
+
+/* education */
+.edu{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px}
+.edu>div{border-radius:20px;padding:30px 30px}
+.edu .main{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.edu .main::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:rgba(255,201,60,.95)}
+.edu .main>*{position:relative;z-index:1}
+.edu .yrs{display:inline-block;background:rgba(255,255,255,.16);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:18px}
+.edu .main h3{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin-bottom:10px;max-width:16ch}
+.edu .main p{color:rgba(255,255,255,.82);max-width:36ch}
+.edu .top{display:inline-block;margin-top:20px;background:var(--sun);color:var(--sun-ink);font-weight:700;font-size:14px;border-radius:10px;padding:8px 14px}
+.edu .side{background:var(--surface);border:1px solid var(--line)}
+.edu .side h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.edu .side p{color:var(--muted)}
+
+/* ideas */
+.ideas-intro{color:var(--muted);font-size:18px;margin:-8px 0 24px;max-width:52ch}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.idea{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.idea .top{padding:22px 22px 20px;color:#fff;min-height:152px}
+.idea .top.gold{background:var(--sun);color:var(--sun-ink)}
+.idea .top.blue{background:var(--blue)}
+.idea .top.ink{background:#10132B;color:#fff}
+.idea .where{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:10px}
+.idea h3{font-size:clamp(26px,3vw,32px);font-weight:800}
+.idea dl{padding:20px 22px 24px;display:grid;gap:4px}
+.idea dt{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-top:12px}
+.idea dt:first-child{margin-top:0}
+.idea dd{margin:0}
+.builder{margin-top:26px;font-family:var(--display);font-weight:700;font-size:clamp(20px,2.6vw,26px);line-height:1.25;max-width:34ch}
+
+/* timeline */
+.tl{list-style:none;position:relative;margin-left:8px;padding-left:30px;border-left:2px solid var(--line);display:grid;gap:30px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-39px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--blue)}
+.when{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-variant-numeric:tabular-nums;margin-bottom:6px}
+.tl h3{font-size:clamp(22px,2.8vw,28px);font-weight:700;margin-bottom:2px}
+.tl .org{color:var(--muted);font-weight:500;margin-bottom:8px}
+.tl p{max-width:62ch}
+.tl li.star{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.tl li.star::before{left:-41px;top:28px;background:var(--sun);border-color:var(--sun)}
+.tl li.star .tag{display:inline-block;background:var(--sun);color:var(--sun-ink);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:6px;padding:3px 9px;margin-bottom:10px}
+
+/* skills */
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skills span{font-family:var(--display);font-weight:700;font-size:clamp(17px,2.2vw,21px);background:var(--chipbg);color:var(--accent);border-radius:999px;padding:11px 22px}
+.skills span:nth-child(3n+2){background:var(--blue);color:#fff}
+.skills span:nth-child(5n){background:var(--sun);color:var(--sun-ink)}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.num{padding:26px 24px 24px 0;min-width:0}
+.num+.num{padding-left:24px;border-left:2px solid var(--line)}
+.num b{display:block;font-family:var(--display);font-size:clamp(38px,6vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--accent)}
+.num span{display:block;color:var(--muted);margin-top:10px;font-size:14.5px}
+
+/* contact */
+.contact{margin-top:72px;background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden;padding-top:60px;padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+.contact::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-80px;top:-100px;background:var(--sun);opacity:.95}
+.contact .in{position:relative;z-index:1}
+.contact h2{font-size:clamp(36px,6vw,64px);margin-bottom:10px}
+.contact p{color:var(--hero-soft);max-width:44ch}
+.ways{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.way{display:flex;flex-direction:column;gap:2px;min-width:0;padding:16px 20px;border:1px solid rgba(255,255,255,.35);border-radius:14px;flex:1 1 240px;background:rgba(255,255,255,.06)}
+.way small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.7;font-weight:600}
+.way span,.way a{color:var(--hero-ink);font-size:17px;font-weight:600;overflow-wrap:anywhere;text-decoration:none}
+.way button{align-self:flex-start;margin-top:8px;font:inherit;font-size:13px;font-weight:600;color:var(--hero-ink);background:transparent;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 12px;cursor:pointer}
+
+@media (max-width:760px){
+  .creds{grid-template-columns:minmax(0,1fr);margin-top:-64px}
+  .edu{grid-template-columns:minmax(0,1fr)}
+  .ideas{grid-template-columns:minmax(0,1fr)}
+  .idea .top{min-height:0}
+  .edu>div{padding:24px 22px}
+  .nums{grid-template-columns:minmax(0,1fr)}
+  .num{padding:20px 0}
+  .num+.num{padding-left:0;border-left:0;border-top:2px solid var(--line)}
+  .hero{padding-bottom:112px}
+  .hero::after{display:none}
+  .mono{order:-1}
+  .tl{padding-left:24px}
+  .tl li::before{left:-33px}
+  .tl li.star::before{left:-35px}
+}
+</style>
+
+<header class="hero">
+  <div class="in">
+    <div class="hero-text">
+      <div class="label">Portfolio · Social media and communications</div>
+      <h1>Kanal Aggarwal</h1>
+      <p class="lead">Journalism and mass communication graduate. I create content, run social media and handle communications for companies, NGOs and brands.</p>
+      <div class="reach">
+        <span>Delhi, India</span>
+        <span>aggarwalkanal1825@gmail.com</span>
+        <span>+91 80769 17137</span>
+      </div>
+    </div>
+    <div class="mono" aria-hidden="true">KA</div>
+  </div>
+</header>
+
+<div class="in">
+  <div class="creds">
+    <div class="cred hot"><b>Nestlé</b><span>Corporate Affairs Intern, 2026</span></div>
+    <div class="cred"><b>Ranked 1st</b><span>in college, across all semesters</span></div>
+    <div class="cred"><b>McKinsey Forward</b><span>Selected for the program</span></div>
+  </div>
+
+  <section id="education">
+    <div class="head"><h2>Education</h2></div>
+    <div class="edu">
+      <div class="main">
+        <span class="yrs">2023 to 2026</span>
+        <h3>Bachelor of Arts, Journalism and Mass Communication</h3>
+        <p>Guru Gobind Singh Indraprastha University, Delhi</p>
+        <span class="top">Ranked first in college across all semesters</span>
+      </div>
+      <div class="side">
+        <h3>CBSE, Class 12</h3>
+        <p>Business and Commerce<br>April 2022 to March 2023</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ideas">
+    <div class="head"><h2>Ideas I've put to work</h2></div>
+    <p class="ideas-intro">Three times I was given a goal and had to find my own way to it.</p>
+    <div class="ideas">
+      <article class="idea">
+        <div class="top gold"><span class="where">Humanitarian Aid International</span><h3>Plant A Tree</h3></div>
+        <dl>
+          <dt>The goal</dt><dd>Bring in engagement and donations for environmental recovery.</dd>
+          <dt>My idea</dt><dd>A fundraising campaign that I designed and ran myself, from the first post to the last donor.</dd>
+          <dt>What came of it</dt><dd>Recognised by the CEO and HR team for initiative and quality of execution.</dd>
+        </dl>
+      </article>
+      <article class="idea">
+        <div class="top blue"><span class="where">Nestlé · Corporate Affairs</span><h3>Mapping NGOs</h3></div>
+        <dl>
+          <dt>The goal</dt><dd>Find NGOs that fit Nestlé's CSR objectives for factory-led community projects.</dd>
+          <dt>My idea</dt><dd>My own approach to the mapping, which stood out for how different it was.</dd>
+          <dt>What came of it</dt><dd>NGOs identified and onboarded for the initiatives.</dd>
+        </dl>
+      </article>
+      <article class="idea">
+        <div class="top ink"><span class="where">Energy-sector company pages</span><h3>From zero to 1,000</h3></div>
+        <dl>
+          <dt>The goal</dt><dd>Build an audience and a flow of leads on LinkedIn for energy and industrial companies.</dd>
+          <dt>My idea</dt><dd>Content and positioning ideas of my own, with no ads.</dd>
+          <dt>What came of it</dt><dd>About 1,000 followers in 2 to 3 months, organically, and 20+ leads and enquiries.</dd>
+        </dl>
+      </article>
+    </div>
+    <p class="builder">I also started my own company. Making something from nothing is how I like to work.</p>
+  </section>
+
+  <section id="experience">
+    <div class="head"><h2>Experience</h2></div>
+    <ol class="tl">
+      <li>
+        <div class="when">Nov 2026 to present</div>
+        <h3>Founder</h3>
+        <div class="org">Direktion</div>
+        <p>Building a practice that handles LinkedIn, hiring and company documents for founders.</p>
+      </li>
+      <li class="star">
+        <span class="tag">Corporate Affairs</span>
+        <div class="when">Apr to May 2026 · Gurugram</div>
+        <h3>Corporate Affairs Intern</h3>
+        <div class="org">Nestlé</div>
+        <p>Identified and onboarded NGOs for factory-led CSR initiatives, and coordinated with CSR teams and partners to keep projects on schedule.</p>
+      </li>
+      <li>
+        <div class="when">Jan 2024 to Mar 2026</div>
+        <h3>Freelance Resume Writer</h3>
+        <div class="org">Pitch Perfect Resume</div>
+        <p>Wrote resumes, LinkedIn profiles and career positioning for 200+ clients.</p>
+      </li>
+      <li>
+        <div class="when">Jun to Aug 2025 · New Delhi</div>
+        <h3>Communications Intern</h3>
+        <div class="org">Humanitarian Aid International</div>
+        <p>Ran social media and awareness campaigns, and coordinated the "Plant A Tree" campaign. Recognised by the CEO and HR team.</p>
+      </li>
+      <li>
+        <div class="when">Apr to Jul 2025</div>
+        <h3>Public Relations Intern</h3>
+        <div class="org">Youth India Foundation</div>
+        <p>Reached out to speakers and partners, and planned speaker sessions on social impact.</p>
+      </li>
+      <li>
+        <div class="when">Jan to Feb 2025</div>
+        <h3>Content Writer and Manager</h3>
+        <div class="org">News Drishti</div>
+        <p>Planned content and wrote SEO copy for digital platforms.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="skills">
+    <div class="head"><h2>What I do</h2></div>
+    <div class="skills">
+      <span>Content creation</span><span>Social media</span><span>Community building</span><span>Storytelling</span><span>LinkedIn</span><span>SEO writing</span><span>Outreach and PR</span><span>Campaign coordination</span>
+    </div>
+  </section>
+
+</div>
+
+<footer class="contact" id="contact">
+  <div class="in">
+    <h2>Let's talk</h2>
+    <p>Happy to take a short trial task or a call, whichever suits you.</p>
+    <div class="ways">
+      <div class="way"><small>Email</small><span>aggarwalkanal1825@gmail.com</span><button type="button" data-copy="aggarwalkanal1825@gmail.com">Copy</button></div>
+      <div class="way"><small>Phone</small><span>+91 80769 17137</span><button type="button" data-copy="+91 80769 17137">Copy</button></div>
+      <div class="way"><small>LinkedIn</small><a href="https://www.linkedin.com/in/kanal-aggarwal-b173232ba" target="_blank" rel="noopener">linkedin.com/in/kanal-aggarwal-b173232ba</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.getAttribute('data-copy');
+    var done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)};
+    var fallback=function(){var s=b.previousElementSibling;var r=document.createRange();r.selectNodeContents(s);var sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='Selected';setTimeout(function(){b.textContent='Copy'},1500)};
+    try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
+  });
+});
+</script>
+
+</body></html>
